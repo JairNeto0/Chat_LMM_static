@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Chat com LLM Local</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="phone">
+
+        <div class="header">
+            <div class="avatar">IA</div>
+            <div>
+                <h1>Assistente Local</h1>
+                <p>Interface online + LLM local</p>
+            </div>
+        </div>
+
+        <div class="config">
+            <label for="model">Modelo:</label>
+            <input 
+                id="model" 
+                type="text" 
+                value="llama3.2:1b"
+            >
+        </div>
+
+        <div id="chat" class="chat">
+            <div class="message bot">
+                Olá! Eu sou um chat conectado ao Ollama local. Faça uma pergunta.
+            </div>
+        </div>
+
+        <div class="input-area">
+            <input 
+                type="text" 
+                id="userInput" 
+                placeholder="Digite sua mensagem..."
+                autocomplete="off"
+            >
+            <button onclick="sendMessage()">Enviar</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
